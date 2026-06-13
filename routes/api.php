@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\RouteController;
 use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
@@ -11,6 +12,7 @@ Route::get('/user', function (Request $request) {
     ];
 });
 
-Route::prefix('route')->group(function () {
-    // Route::get('bus', [BusController::class])
+Route::prefix('routes')->group(function () {
+    Route::get('/', [RouteController::class, 'index']);
+    Route::post('/', [RouteController::class, 'store']);
 });
