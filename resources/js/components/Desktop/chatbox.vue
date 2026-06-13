@@ -49,7 +49,7 @@ const sendMessage = () => {
         </div>
 
         <!-- Input -->
-        <div class="border-t bg-white p-4">
+        <div class="bg-white p-4">
             <div class="flex gap-2">
                 <input
                     v-model="message"
