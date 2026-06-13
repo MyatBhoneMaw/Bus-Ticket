@@ -1,5 +1,6 @@
 <script setup>
 import { ref } from "vue";
+import Header from "./header.vue";
 
 const message = ref("");
 const messages = ref([
@@ -24,9 +25,7 @@ const sendMessage = () => {
 <template>
     <div class="flex flex-col h-screen bg-slate-100">
         <!-- Header -->
-        <div class="bg-slate-900 text-white p-4 text-center font-semibold">
-            AI Chat
-        </div>
+        <Header />
 
         <!-- Messages -->
         <div class="flex-1 overflow-y-auto p-4 space-y-4">
