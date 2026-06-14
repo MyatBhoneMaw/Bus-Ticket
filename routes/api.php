@@ -15,4 +15,5 @@ Route::get('/user', function (Request $request) {
 Route::prefix('routes')->group(function () {
     Route::get('/', [RouteController::class, 'index']);
     Route::post('/', [RouteController::class, 'store']);
+    Route::get('/{id}', [RouteController::class, 'show']);
 });

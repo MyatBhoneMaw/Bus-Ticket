@@ -2,12 +2,14 @@
 
 namespace App\Repositories\Route;
 
+use App\Models\Route;
 use Illuminate\Http\Request;
 
 class StoreRoute
 {
-    public function exectue(Request $request)
+    // Repository
+    public function create(array $data)
     {
-        return "Hello";
+        return Route::create($data);
     }
 }
