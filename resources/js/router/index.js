@@ -18,7 +18,7 @@ const routes = [
         component: About
     },
     { 
-        path: '/chat-box', 
+        path: '/mcp', 
         name : 'ChatBox',
         component: ChatBox
     },
