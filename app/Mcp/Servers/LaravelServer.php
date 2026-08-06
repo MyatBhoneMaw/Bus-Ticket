@@ -2,10 +2,11 @@
 
 namespace App\Mcp\Servers;
 
-use App\Mcp\Tools\CurrentWeatherTool;
+
+use App\Mcp\Tools\ListUsers;
 use Laravel\Mcp\Server;
 
-class WeatherServer extends Server
+class LaravelServer extends Server
 {
     /**
      * The tools registered with this MCP server.
@@ -13,6 +14,6 @@ class WeatherServer extends Server
      * @var array<int, class-string<\Laravel\Mcp\Server\Tool>>
      */
     protected array $tools = [
-        CurrentWeatherTool::class,
+        ListUsers::class,
     ];
 }

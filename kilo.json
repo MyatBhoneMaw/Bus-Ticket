@@ -1,0 +1,24 @@
+{
+  "$schema": "https://app.kilo.ai/config.json",
+
+  "mcp": {
+    "weather": {
+      "type": "local",
+      "command": [
+        "php",
+        "artisan",
+        "mcp:start",
+        "weather"
+      ]
+    },
+    "laravel": {
+      "type": "local",
+      "command": [
+        "php",
+        "artisan",
+        "mcp:start",
+        "laravel"
+      ]
+    }
+  }
+}
